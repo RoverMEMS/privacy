@@ -6,6 +6,9 @@
 <title>RoverMEMS｜ローバーミニ（クラシックミニ）MEMS ECU診断アプリ｜Android・iPhone対応・無料</title>
 <meta name="description" content="ローバーミニ（クラシックミニ・オールドミニ）SPiのMEMS ECUを、スマホで診断できる無料アプリ。Android（Google Play）とiPhone（iOS）に対応。Bluetoothでつなぎ、エンジン回転数・水温・センサー値をリアルタイム表示、走行ログも自動保存。">
 <link rel="canonical" href="https://rovermems.github.io/privacy/lp/">
+<link rel="alternate" hreflang="ja" href="https://rovermems.github.io/privacy/lp/">
+<link rel="alternate" hreflang="en" href="https://rovermems.github.io/privacy/lp/en/">
+<link rel="alternate" hreflang="x-default" href="https://rovermems.github.io/privacy/lp/en/">
 <meta name="theme-color" content="#0f172a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RoverMEMS">
@@ -44,6 +47,8 @@
 }
 </script>
 <style>
+  .lang-link { color: #fef3c7; font-size: 0.85rem; font-weight: 700; text-decoration: none; border: 1px solid rgba(254,243,199,0.6); border-radius: 999px; padding: 4px 12px; white-space: nowrap; }
+  .top-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
   img { height: auto; } /* width/height属性で縦が伸びないように */
   :root {
     --bg-dark: #0f172a;
@@ -608,7 +613,7 @@
     <div class="hero-content">
       <div class="top-bar">
         <div class="logo">RoverMEMS</div>
-        <span class="badge">ローバーミニ SPi（MEMS搭載車）専用</span>
+        <div class="top-right"><span class="badge">ローバーミニ SPi（MEMS搭載車）専用</span><a class="lang-link" href="en/" hreflang="en" lang="en">English</a></div>
       </div>
       <div class="hero-main">
         <h1>ミニオーナーが開発した、<br>新しいECU診断アプリ</h1>
